@@ -1,5 +1,5 @@
 # App Overview
-This is utility companion app to Red Hat Identity Manager and Keycloak that provides extra functionality.  In particular:
+This is a companion app to Red Hat Identity Manager and Keycloak that provides extra functionality.  In particular:
 
 **1. Syncs account directory info to an Oracle relational database**    
 For apps that prefer to access data via SQL.
