@@ -4,7 +4,7 @@ This is utility companion app to Red Hat Identity Manager and Keycloak that prov
 1. Syncs account directory info to an Oracle relational database for apps that prefer to access data via SQL.
 
 2. Puts some "Audit" in Identity, Policy, and Audit (IPA)   
-Red Hat Identity Manager is based on FreeIPA, which stands for Identity, Policy, and Audit.  However, the Audit piece is mostly missing.  For our use-case we need a history of group membership changes.  This app accomplishes this task vi the sync of account directory info to the Oracle database.  See: [Where is the "Audit" in IPA?](https://lists.fedorahosted.org/archives/list/freeipa-users@lists.fedorahosted.org/thread/O33I6CNRWDITNHT6TZCWR3Q4543IAQTU/). 
+Red Hat Identity Manager is based on FreeIPA, which stands for Identity, Policy, and Audit.  However, the Audit piece is mostly missing.  For our use-case we need a history of group membership changes.  This app accomplishes this task via the sync of account directory info to the Oracle database.  See: [Where is the "Audit" in IPA?](https://lists.fedorahosted.org/archives/list/freeipa-users@lists.fedorahosted.org/thread/O33I6CNRWDITNHT6TZCWR3Q4543IAQTU/). 
 
 3. Adds a simplified password change          
 Provides a one stop shop instead of pointing users to IdM web interface for this.  
