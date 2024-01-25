@@ -5,7 +5,7 @@ This is a companion app to Red Hat Identity Manager and Keycloak that provides e
 For apps that prefer to access data via SQL.
 
 **2. Puts some "Audit" in Identity, Policy, and Audit (IPA)**   
-Red Hat Identity Manager is based on FreeIPA, which stands for Identity, Policy, and Audit.  However, the Audit piece is mostly missing.  For our use-case we need a history of group membership changes.  This app accomplishes this task via the sync of account directory info to the Oracle database.  See: [Where is the "Audit" in IPA?](https://lists.fedorahosted.org/archives/list/freeipa-users@lists.fedorahosted.org/thread/O33I6CNRWDITNHT6TZCWR3Q4543IAQTU/)   
+Red Hat Identity Manager (IdM) is based on FreeIPA, which stands for Identity, Policy, and Audit.  However, the Audit piece is mostly missing.  For our use-case we need a history of group membership changes.  This app accomplishes this task via the sync of account directory info to the Oracle database.  See: [Where is the "Audit" in IPA?](https://lists.fedorahosted.org/archives/list/freeipa-users@lists.fedorahosted.org/thread/O33I6CNRWDITNHT6TZCWR3Q4543IAQTU/)   
 
 **3. Adds an alternative password reset option via a brokered identity**   
 As an alternative to an out-of-band communication of a one-time-password to users in need of password reset, this app provides the option for admins to temporarily allow users to reset their password after authenticating with a brokered identity.  An admin must enable this action and it expires quickly.  This avoids communication of one-time password, plus avoids complications with Keycloak web login needing to prompt for a password change.
