@@ -11,7 +11,7 @@ Red Hat Identity Manager (IdM) is based on FreeIPA, which stands for Identity, P
 As an alternative to an out-of-band communication of a one-time-password to users in need of password reset, this app provides the option for admins to temporarily allow users to reset their password after authenticating with a brokered identity.  An admin must enable this action and it expires quickly.  This avoids communication of one-time password, plus avoids complications with Keycloak web login needing to prompt for a password change.
 
 **4. Creates a simplified profile and directory interface for users**   
-Both Keycloak and IdM provide web interfaces for users to view their own profile and IdM at least provides a directory search.  Both interfaces are effectively disabled for users at our site (inaccessible / no proxy) due to complexity of interfaces and unfamiliarity with our users.  We want to provide a custom experience that matches our other "smoothness" apps and is simple.
+Both Keycloak and IdM provide web interfaces for users to view their own profile and IdM at least provides a directory search.  Both interfaces are effectively disabled for users at our site (inaccessible / no proxy) due to complexity of interfaces and unfamiliarity with our users.  We want to provide a custom experience that matches our other "smoothness" apps and is simple.   Provide an easy way to check password expiration.
 
 **5. Adds a simplified password change**         
 Provides a one stop shop instead of pointing users to IdM web interface for this.
